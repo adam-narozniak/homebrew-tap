@@ -1,6 +1,6 @@
 cask "local-tts" do
-  version "0.2.0"
-  sha256 "cbebc0ef4ad0ff82ab89c31828e88ef78467c66e0fa470c7b16ef8c342ba5608"
+  version "0.2.1"
+  sha256 "f7a94c76adf758ca03c82b85a88834775de862fef20e6edf6141f36825c3a7ff"
 
   url "https://github.com/adam-narozniak/local-tts-with-highlighting-for-ai-agents/releases/download/v#{version}/Local-TTS-#{version}-arm64.dmg"
   name "Local TTS"
